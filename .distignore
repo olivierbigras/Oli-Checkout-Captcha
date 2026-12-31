@@ -20,6 +20,9 @@ package.json
 package-lock.json
 npm-shrinkwrap.json
 *.md
+*.MD
+*.Md
+*.mD
 !readme.txt
 *.sh
 .phpunit.result.cache
@@ -27,3 +30,4 @@ npm-shrinkwrap.json
 
 # Aucun fichier Markdown dans le paquet de distribution.
 *.markdown
+*.MARKDOWN
