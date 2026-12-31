@@ -19,6 +19,8 @@
 /package-lock.json export-ignore
 /npm-shrinkwrap.json export-ignore
 *.md export-ignore
-/CHANGELOG.md -export-ignore
 /*.sh export-ignore
 /.wordpress-org export-ignore
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.markdown export-ignore

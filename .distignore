@@ -21,7 +21,9 @@ package-lock.json
 npm-shrinkwrap.json
 *.md
 !readme.txt
-!CHANGELOG.md
 *.sh
 .phpunit.result.cache
 /.wordpress-org
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.markdown
