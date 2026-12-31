@@ -21,3 +21,4 @@
 *.md export-ignore
 /CHANGELOG.md -export-ignore
 /*.sh export-ignore
+/.wordpress-org export-ignore
