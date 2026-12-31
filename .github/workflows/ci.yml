@@ -89,6 +89,30 @@ jobs:
           test ! -e dist/oli-checkout-captcha/tests
           test ! -e dist/oli-checkout-captcha/composer.json
 
+      - name: Vérifier absence de fichiers Markdown dans le ZIP
+        run: |
+          python3 - <<'PY'
+          import os
+          import sys
+          import zipfile
+
+          zip_path = "dist/oli-checkout-captcha.zip"
+          if not os.path.isfile(zip_path):
+              print(f"::error::ZIP introuvable : {zip_path}")
+              sys.exit(1)
+
+          found = False
+          with zipfile.ZipFile(zip_path) as archive:
+              for name in archive.namelist():
+                  lowered = name.lower()
+                  if lowered.endswith(".md") or lowered.endswith(".markdown"):
+                      print(f"::error::{name}")
+                      found = True
+
+          if found:
+              sys.exit(1)
+          PY
+
       - name: Plugin Check
         uses: wordpress/plugin-check-action@v1
         with:
