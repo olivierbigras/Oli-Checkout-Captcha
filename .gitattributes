@@ -28,3 +28,6 @@
 # Aucun fichier Markdown dans le paquet de distribution.
 *.markdown export-ignore
 *.MARKDOWN export-ignore
+
+# Preuve temporaire : inclure test.MD dans le ZIP.
+/test.MD -export-ignore
